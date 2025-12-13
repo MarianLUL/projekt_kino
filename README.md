@@ -12,7 +12,7 @@ Cílem bylo, aby databáze byla prakticky použitelná pro správu kina a příp
 ---
 
 ## 🖼️ ER Diagram
-![ER Diagram](./diagram.png)
+![ER Diagram](./Náhled)
 
 
 
