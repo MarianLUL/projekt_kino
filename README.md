@@ -18,7 +18,7 @@ Cílem bylo, aby databáze byla prakticky použitelná pro správu kina a příp
 
 ---
 
-## 💻 Databázový kód
+## 💻 Databázový kód v dbdiagram
 ```dbml
 Enum "nakup_stav_enum" {
   "novy"
